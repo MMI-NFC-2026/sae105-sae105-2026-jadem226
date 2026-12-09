@@ -4,6 +4,8 @@ Pour chaque section, note au fil de la semaine tes choix et tes difficultés : 
 
 ## La maquette
 
+J'ai eu un peu de mal avec l'auto layout et les variables mais je crois que j'ai à peu près réussi à tout organiser au final. 
+
 ## Le HTML
 
 ## Le CSS
