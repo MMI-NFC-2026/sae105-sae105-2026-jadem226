@@ -19,6 +19,7 @@ J'ai trouvé mon défi assez simple comparé à ce que mes camarades ont put rec
 
 ## L’accessibilité
 
+Quasiment chaque images ont des alts.
 
 
 ## Le poids des pages
@@ -29,4 +30,4 @@ Il me semble que les pages sont assez légères. J'allais presque oublier de met
 
 ## L’IA
 
-L'IA m'a énormément aidé même si j'aurais aimé faire plus par moi même. Tout de même, j'ai essayé de faire attention à comprendre tout ce qu'elle à mit plutot que de copier coller sans savoir ce que chaque choses faisait. C'était très utile pour exliquer ce que je ne comprenais pas et pour gagner du temps. J'aimerais moins l'utiliser dans le futur en gérant mieux mon temps.
+L'IA m'a énormément aidé même si j'aurais aimé faire plus par moi même. Tout de même, j'ai essayé de faire attention à comprendre tout ce qu'elle à mit plutot que de copier coller sans savoir ce que chaque choses faisait. C'était très utile pour exliquer ce que je ne comprenais pas et pour gagner beaucoup de temps. J'aimerais moins l'utiliser dans le futur en gérant mieux mon temps.
