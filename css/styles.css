@@ -1,5 +1,5 @@
 /* ==========================================================================
-   CHARTE (variables de la maquette Figma)
+   CHARTE 
    ========================================================================== */
 :root {
   /* Couleurs */
@@ -482,7 +482,13 @@ figcaption, .equipe p, .filtres label, .infos dt, .contenu--mentions p {
 .infos dl div, .equipe li { display: grid; gap: 0.25rem; }
 
 .liste-coche { display: grid; gap: 1rem; }
-.liste-coche img { width: 1.5rem; height: 1.5rem; }
+/* Coche couleur accent : la forme du SVG sert de masque sur un fond coloré */
+.coche {
+  width: 1.5rem;
+  height: 1.5rem;
+  background-color: var(--icones-accent);
+  mask: url("../assets/icons/coche.svg") center / contain no-repeat;
+}
 .accessibilite { gap: 0.5rem; }
 
 .galerie { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
@@ -593,7 +599,14 @@ body:has(.visionneuse[open]) { overflow: hidden; }
 .equipe { gap: 1.5rem; }
 
 .partenaires { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 2.5rem; }
-.partenaires img { width: 100%; height: 5.625rem; object-fit: cover; }
+/* Cadres tous identiques ; le logo y tient en entier (contain), sans être rogné */
+.partenaires img {
+  width: 100%;
+  height: 5.625rem;
+  padding: 0.5rem;
+  object-fit: contain;
+  background-color: var(--bulles-texte);
+}
 
 /* --- Contact -------------------------------------------------------------- */
 .formulaire { display: grid; gap: 1.25rem; }

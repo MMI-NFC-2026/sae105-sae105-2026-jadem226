@@ -16,7 +16,7 @@ if (liensPhotos.length > 0) {
     };
   });
 
-  // La fenêtre <dialog> : elle bloque le focus à l'intérieur et se ferme avec Échap
+  // La fenêtre <dialog> : bloque le focus à l'intérieur et se ferme avec Échap
   const visionneuse = document.createElement("dialog");
   visionneuse.className = "visionneuse";
   visionneuse.setAttribute("aria-label", "Photo agrandie");
