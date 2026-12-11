@@ -19,7 +19,7 @@ J'ai trouvé mon défi assez simple comparé à ce que mes camarades ont put rec
 
 ## L’accessibilité
 
-Quasiment chaque images ont des alts.
+Quasiment chaque images ont des alts. C'est assez difficile de prendre en compte tout les paramètre à ajouter pour l'accessibilité.
 
 
 ## Le poids des pages
@@ -27,6 +27,7 @@ Quasiment chaque images ont des alts.
 Il me semble que les pages sont assez légères. J'allais presque oublier de mettre les photos en avif, mais je m'en suis rappelé après.
 
 ## Le JavaScript
+
 
 ## L’IA
 
