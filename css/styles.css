@@ -98,7 +98,7 @@ ul { padding: 0; list-style: none; }
   outline-offset: 3px;
 }
 
-/* --- Styles de texte (repris des styles Figma) ---------------------------- */
+/* --- Styles de texte ---------------------------- */
 
 /* « grand titre » */
 h1 {
@@ -169,7 +169,7 @@ figcaption, .equipe p, .filtres label, .infos dt, .contenu--mentions p {
   font-weight: var(--gras);
 }
 
-/* Les icônes SVG sont foncées : on les passe en clair sur fond foncé */
+/* icônes SVG foncées : passe en clair sur fond foncé */
 .Menu img, .pied img { filter: brightness(0) invert(0.95); }
 
 /* ==========================================================================
@@ -238,7 +238,8 @@ figcaption, .equipe p, .filtres label, .infos dt, .contenu--mentions p {
 }
 
 .carte:has(.carte__lien):hover { border-color: var(--logo-bouton); }
-.carte__lien { display: block; color: inherit; text-decoration: none; }
+.concerts__liste > li, .carrousel__element { display: grid; }
+.carte__lien { display: block; height: 100%; color: inherit; text-decoration: none; }
 .carte__lien:focus-visible { outline-offset: -4px; }
 .carte__image { width: 100%; height: 11rem; object-fit: cover; }
 
@@ -261,7 +262,7 @@ figcaption, .equipe p, .filtres label, .infos dt, .contenu--mentions p {
 /* Champs de formulaire */
 .champ { display: grid; gap: 0.375rem; }
 
-/* Champs en pilule, comme les boutons ; le message garde des coins de 8 px */
+
 .champ input, .champ select, .champ textarea {
   width: 100%;
   min-height: 3rem;
@@ -441,7 +442,7 @@ figcaption, .equipe p, .filtres label, .infos dt, .contenu--mentions p {
 .temoignage figcaption { color: var(--accents); font-size: var(--size-m); }
 
 /* ==========================================================================
-   PAGES INTÉRIEURES (une seule colonne sur fond clair)
+   PAGES INTÉRIEURES 
    ========================================================================== */
 .contenu { display: grid; gap: 1.5rem; padding: 1rem 1.5rem 4rem; }
 .contenu--fiche { gap: 2.5rem; }
@@ -451,7 +452,7 @@ figcaption, .equipe p, .filtres label, .infos dt, .contenu--mentions p {
 .bloc { display: grid; gap: 1.5rem; }
 .bloc--serre { gap: 1rem; }
 
-/* Titre lu par les lecteurs d'écran mais invisible à l'écran */
+/* Titre lu par lecteurs d'écran mais invisible à l'écran */
 .visuellement-cache {
   position: absolute;
   width: 1px;
@@ -489,8 +490,7 @@ figcaption, .equipe p, .filtres label, .infos dt, .contenu--mentions p {
 
 .autre-concert__navigation { display: flex; justify-content: center; gap: 4.75rem; }
 
-/* Carrousel « Un autre concert ? » : défilement horizontal qui s’aimante
-   sur chaque carte (fonctionne aussi au doigt, sans JavaScript) */
+/* Carrousel « Un autre concert ? » */
 .carrousel { display: grid; gap: 1rem; }
 
 .carrousel__liste {
@@ -506,7 +506,7 @@ figcaption, .equipe p, .filtres label, .infos dt, .contenu--mentions p {
 
 .carrousel__liste::-webkit-scrollbar { display: none; }
 .carrousel__element { scroll-snap-align: start; }
-.carrousel__element .carte { height: 100%; }
+
 
 /* Photos cliquables des fiches (s'ouvrent dans la visionneuse) */
 .photo-agrandir { display: block; cursor: zoom-in; }
@@ -532,7 +532,7 @@ figcaption, .equipe p, .filtres label, .infos dt, .contenu--mentions p {
 }
 
 .visionneuse::backdrop { background-color: var(--fond-2---footer); }
-body:has(.visionneuse[open]) { overflow: hidden; }  /* la page ne défile pas derrière */
+body:has(.visionneuse[open]) { overflow: hidden; }  
 
 .visionneuse__figure { display: grid; gap: 0.75rem; justify-items: center; width: 100%; max-width: 60rem; }
 
@@ -565,7 +565,7 @@ body:has(.visionneuse[open]) { overflow: hidden; }  /* la page ne défile pas de
 .visionneuse .bouton-rond:hover { background-color: var(--tracé-fond-foncé); }
 .visionneuse :focus-visible { outline-color: var(--accents); }
 
-/* Concert complet : mention rouille sur les cartes, message + lien sur la fiche */
+/* Concert complet*/
 .complet { color: var(--icones-accent); font-weight: var(--gras); }
 .complet-bloc { display: grid; gap: 1.5rem; }
 .complet-bloc__texte { color: var(--txt-2); line-height: var(--hauteur-txt-principal); }
@@ -593,14 +593,7 @@ body:has(.visionneuse[open]) { overflow: hidden; }  /* la page ne défile pas de
 .equipe { gap: 1.5rem; }
 
 .partenaires { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 2.5rem; }
-/* Logos entièrement visibles (contain) dans des cases toutes identiques */
-.partenaires img {
-  width: 100%;
-  height: 5.625rem;
-  padding: 0.5rem;
-  object-fit: contain;
-  background-color: var(--bulles-texte);
-}
+.partenaires img { width: 100%; height: 5.625rem; object-fit: cover; }
 
 /* --- Contact -------------------------------------------------------------- */
 .formulaire { display: grid; gap: 1.25rem; }
@@ -617,7 +610,7 @@ body:has(.visionneuse[open]) { overflow: hidden; }  /* la page ne défile pas de
 .contenu--mentions a:hover { color: var(--logo-bouton); }
 
 /* ==========================================================================
-   TABLETTE / BUREAU (à partir de 768 px)
+   TABLETTE / BUREAU 
    ========================================================================== */
 @media (min-width: 48rem) {
   .entete, .pied, .accroche, .concerts, .etapes, .temoignage, .benevoles, .contenu {
@@ -625,9 +618,16 @@ body:has(.visionneuse[open]) { overflow: hidden; }  /* la page ne défile pas de
   }
 
   /* Accueil : texte à gauche, image à droite */
-  .accroche { grid-template-columns: 1fr 1fr; column-gap: 3rem; align-content: center; }
+  /* Texte à gauche, image à droite. Les lignes vides (1fr) en haut et en bas
+     prennent la hauteur en trop : le texte reste centré et l’étiquette
+     garde sa taille, au lieu de s’étirer avec l’image. */
+  .accroche { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr repeat(4, auto) 1fr; column-gap: 3rem; }
   .accroche > * { grid-column: 1; }
-  .accroche__image { grid-column: 2; grid-row: 1 / span 4; height: 100%; min-height: 24rem; }
+  .accroche .etiquette { grid-row: 2; }
+  .accroche h1 { grid-row: 3; }
+  .accroche-texte { grid-row: 4; }
+  .accroche .bouton { grid-row: 5; }
+  .accroche__image { grid-column: 2; grid-row: 1 / -1; height: 100%; min-height: 24rem; }
 
   /* Grilles */
   .concerts__liste, .equipe { grid-template-columns: repeat(3, 1fr); }
