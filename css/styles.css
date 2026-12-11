@@ -1,11 +1,49 @@
 
+
+/* Charte */
 :root {
-    --primary-color: #F4F1E8;
-    --texte-color: #1D2A20;
+  /* Mode 1 */
+  /* color */
+  --accents: #d8e5c0;
+  --bulles-texte: #ffffff;
+  --fond-2---footer: #233428;
+  --fond-principal-txt-fond-foncé: #f4f1e8;
+  --icones-accent: #a4552e;
+  --logo-bouton: #3b6637;
+  --sections-fond: #e4e7d4;
+  --tracé-fond-foncé: #f5ede333;
+  --tracés: #c8ccb2;
+  --txt: #1d2a20;
+  --txt-2: #4f5b4c;
+  /* number */
+  --rayon-button: 62.4375rem;
+  --hauteur-étiquette: 1.05rem;
+  --hauteur-titre-site: 1.5625rem;
+  --hauteur-txt-principal: 1.8125rem;
+  --hauteur-titre-secondaire: 1.9938rem;
+  --hauteur-titre-principal: 2.2969rem;
+  --img-card-point: 0.25rem;
+  --img-main-img-bottom: 0.5rem;
+  --img-card-round: 2rem;
+  --img-small2-top: 4.75rem;
+  --img-main-img-top: 9.75rem;
+  --rayon-plan: 0.75rem;
+  --size-s: 0.875rem;
+  --size-m: 1.0625rem;
+  --size-body-l: 1.25rem;
+  --size-body-xl: 1.5rem;
+  --size-title-l: 1.8125rem;
+  --size-title-xl: 2.1875rem;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap");
+
+body {
+  font-family: "Roboto", sans-serif;
 }
 
 
 body {
-  background-color: var(--primary-color);
-  text-color: var(--texte-color);
+  background-color: var(--fond-principal-txt-fond-foncé);
+  text-color: var(--txt);
 }
