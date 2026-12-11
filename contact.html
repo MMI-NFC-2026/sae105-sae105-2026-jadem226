@@ -3,108 +3,139 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Haute Tension</title>
+    <title>Contact — Haute Tension</title>
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+
     <header class="entete">
-<a href="index.html"><img src="assets\icons\logo-eclair.svg"></img></a>
-<p>Haute Tension</p>
-        <button popovertarget="menu-principal" popovertargetaction="toggle"><img src="assets/icons/menu.svg" alt=""></button>
-<nav id="menu-principal" class="Menu" popover>
-    <a href="index.html"><img src="assets\icons\logo-eclair.svg"></img></a>
-<p>Haute Tension</p>
-<button popovertarget="menu-principal" popovertargetaction="hide"><img src="assets\icons\fermer.svg"></img> </button>
-    <ul>
-    <li><a href="concerts.html">La programmation</a></li>
-    <li><a href="la-salle.html">La salle</a></li>
-    <li><a href="contact.html">Contact</a></li>
-    <li><a href="mentions-legales.html">Mentions légales</a></li>
-</ul>
-</nav>
- </header>
+        <a href="index.html" class="marque">
+            <img src="assets/icons/logo-eclair.svg" alt="" class="marque__logo">
+            <span class="marque__nom">Haute Tension</span>
+        </a>
 
+        <button popovertarget="menu-principal" popovertargetaction="toggle" class="menu-principal" aria-label="Ouvrir le menu">
+            <img src="assets/icons/menu.svg" alt="">
+        </button>
 
-<main>
-<nav aria-label="Fil d'Ariane">
-  <ol>
-    <li><a href="/index.html">Accueil</a></li>
-    <li><a href="/contact.html">Contact</a></li>
-  </ol>
-</nav>
-<h1>Contact</h1>
-<p>Une question sur un concert, une proposition d’artiste, une envie de devenir bénévole ? Écrivez-nous. Pour les billets, passez par la billetterie.</p>
+        <nav id="menu-principal" class="Menu" popover aria-label="Menu principal">
+            <div class="Menu__entete">
+                <a href="index.html" class="marque">
+                    <img src="assets/icons/logo-eclair.svg" alt="" class="marque__logo">
+                    <span class="marque__nom">Haute Tension</span>
+                </a>
+                <button popovertarget="menu-principal" popovertargetaction="hide" class="Menu__fermer" aria-label="Fermer le menu">
+                    <img src="assets/icons/fermer.svg" alt="" class="Menu__fermer-icone">
+                </button>
+            </div>
+            <ul class="menu__liste">
+                <li><a href="concerts.html" class="menu__lien">La programmation</a></li>
+                <li><a href="la-salle.html" class="menu__lien">La salle</a></li>
+                <li><a href="contact.html" class="menu__lien" aria-current="page">Contact</a></li>
+                <li><a href="mentions-legales.html" class="menu__lien">Mentions légales</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<section>
-<form>
-<label for="nom">Nom</label>
-<input id="nom" name="nom" type="text">
+<main class="contenu">
+    <nav class="ariane" aria-label="Fil d’Ariane">
+        <ol>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ol>
+    </nav>
 
-<label for="courriel">Courriel</label>
-<input id="courriel" name="courriel" type="mail">
-<p>Pour vous répondre — jamais transmis.</p>
+    <h1>Contact</h1>
+    <p class="intro__texte">Une question sur un concert, une proposition d’artiste, une envie de devenir bénévole ? Écrivez-nous. Pour les billets, passez par la billetterie.</p>
 
-<label for="telephone">Téléphone (facultatif)</label>
-<input id="telephone" name="telephone" type="Number">
+    <form class="formulaire">
+        <div class="champ">
+            <label for="nom">Nom</label>
+            <input id="nom" name="nom" type="text" autocomplete="name" required>
+        </div>
 
-<label for="object-select">Object</label>
-    <select name="object">
-        <option value=""></option>
-        <option value="">Billetterie</option>
-        <option value="">Devenir bénévole</option>
-        <option value="">Proposer un groupe</option>
-        <option value="">Louer un studio</option>
-         <option value="">Autre</option>
-    </select>
+        <div class="champ">
+            <label for="courriel">Courriel</label>
+            <input id="courriel" name="courriel" type="email" autocomplete="email" aria-describedby="courriel-aide" required>
+            <p id="courriel-aide" class="champ__aide">Pour vous répondre — jamais transmis.</p>
+        </div>
 
-    <label for="message">Message</label>
-    <input id="message" name="message" type="text">
-<button type="submit">Envoyer le message</button>
-</form>
-</section>
+        <div class="champ">
+            <label for="telephone">Téléphone (facultatif)</label>
+            <input id="telephone" name="telephone" type="tel" autocomplete="tel">
+        </div>
 
-<section>
-    <div>
-    <img src="assets\icons\map-pin.svg"></img>
-    <p>3 rue de la Centrale, 25700 Valentigney</p>
-    </div>
-    <div>
-    <img src="assets\icons\horloge.svg"></img>
-    <p>billetterie du mardi au vendredi, 14 h – 18 h · les soirs de concert dès l’ouverture des portes</p>
-    </div>
-    <div>
-    <img src="assets\icons\courriel.svg"></img>
-    <a href="mailto:billetterie@haute-tension.fr">billetterie@haute-tension.fr</a>
-    </div>
-    <div>
-    <img src="assets\icons\telephone.svg"></img>
-    <p>03 53 01 00 55</p>
-    </div>
+        <div class="champ">
+            <label for="objet">Objet</label>
+            <select id="objet" name="objet">
+                <option value=""></option>
+                <option value="billetterie">Billetterie</option>
+                <option value="benevole">Devenir bénévole</option>
+                <option value="groupe">Proposer un groupe</option>
+                <option value="studio">Louer un studio</option>
+                <option value="autre">Autre</option>
+            </select>
+        </div>
 
-    <img src="medias\plan-acces.avif" width="600" height=>
-</section>
+        <div class="champ">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+        </div>
 
-    </main>
+        <div class="case">
+            <input id="accord" name="accord" type="checkbox" required>
+            <label for="accord">J’accepte que mes données servent uniquement à traiter ma demande.</label>
+        </div>
 
+        <button type="submit" class="bouton">Envoyer le message <img src="assets/icons/fleche-claire.svg" alt="" class="fleche"></button>
+    </form>
 
+    <section class="bloc">
+        <h2>Nous trouver</h2>
+        <ul class="coordonnees">
+            <li><img src="assets/icons/map-pin.svg" alt="Adresse :">3 rue de la Centrale, 25700 Valentigney</li>
+            <li><img src="assets/icons/horloge.svg" alt="Horaires :">billetterie du mardi au vendredi, 14 h – 18 h · les soirs de concert dès l’ouverture des portes</li>
+            <li><img src="assets/icons/courriel.svg" alt="Courriel :"><a href="mailto:billetterie@haute-tension.fr">billetterie@haute-tension.fr</a></li>
+            <li><img src="assets/icons/telephone.svg" alt="Téléphone :"><a href="tel:+33353010055">03 53 01 00 55</a></li>
+        </ul>
+        <img src="medias/plan-acces.avif" alt="Plan d’accès à la salle Haute Tension, 3 rue de la Centrale à Valentigney" class="plan" width="624" height="484" loading="lazy">
+    </section>
+</main>
 
-    <footer>
-    <img src="assets\icons\logo-eclair.svg"></img>
-<p>Haute Tension</p>
-    <h2>Salle de musiques actuelles</h2>
-    <p>3 rue de la Centrale, 25700 Valentigney</p>
-    <p>billetterie du mardi au vendredi, 14 h – 18 h · les soirs de concert dès l’ouverture des portes</p>
-    <img src="assets/icons/courriel.svg"></img><p>billetterie@haute-tension.fr</p>
-    <img src="assets\icons\telephone.svg"></img><p>03 53 01 00 55</p>
-<ul>
-    <li><a href="concerts.html">La programmation</a></li>
-    <li><a href="la-salle.html">La salle</a></li>
-    <li><a href="contact.html">Contact</a></li>
-    <li><a href="mentions-legales.html">Mentions légales</a></li>
-</ul>
-<p>© 2027 Haute Tension — association loi 1901</p>
+<div class="vague vague--vers-fonce"></div>
 
-</footer>
+    <footer class="pied">
+        <div class="pied__marque">
+            <img src="assets/icons/logo-eclair.svg" alt="">
+            <p class="pied__nom">Haute Tension</p>
+        </div>
+
+        <div class="pied__infos">
+            <h2 class="pied__sous-titre">Salle de musiques actuelles</h2>
+            <p>3 rue de la Centrale, 25700 Valentigney</p>
+            <p>billetterie du mardi au vendredi, 14 h – 18 h · les soirs de concert dès l’ouverture des portes</p>
+        </div>
+
+        <ul class="pied__contacts">
+            <li class="pied__contact">
+                <img src="assets/icons/courriel.svg" alt="Courriel :">
+                <a href="mailto:billetterie@haute-tension.fr" class="pied__lien">billetterie@haute-tension.fr</a>
+            </li>
+            <li class="pied__contact">
+                <img src="assets/icons/telephone.svg" alt="Téléphone :">
+                <a href="tel:+33353010055" class="pied__lien">03 53 01 00 55</a>
+            </li>
+        </ul>
+
+        <ul class="pied__liens">
+            <li><a href="concerts.html" class="pied__lien">La programmation</a></li>
+            <li><a href="la-salle.html" class="pied__lien">La salle</a></li>
+            <li><a href="contact.html" class="pied__lien">Contact</a></li>
+            <li><a href="mentions-legales.html" class="pied__lien">Mentions légales</a></li>
+        </ul>
+
+        <p class="pied__copyright">© 2027 Haute Tension — association loi 1901</p>
+    </footer>
 
 </body>
 </html>

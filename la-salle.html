@@ -3,102 +3,130 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Haute Tension</title>
+    <title>La salle — Haute Tension</title>
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+
     <header class="entete">
-<a href="index.html"><img src="assets\icons\logo-eclair.svg"></img></a>
-<p>Haute Tension</p>
-        <button popovertarget="menu-principal" popovertargetaction="toggle"><img src="assets/icons/menu.svg" alt=""></button>
-<nav id="menu-principal" class="Menu" popover>
-    <a href="index.html"><img src="assets\icons\logo-eclair.svg"></img></a>
-<p>Haute Tension</p>
-<button popovertarget="menu-principal" popovertargetaction="hide"><img src="assets\icons\fermer.svg"></img> </button>
-    <ul>
-    <li><a href="concerts.html">La programmation</a></li>
-    <li><a href="la-salle.html">La salle</a></li>
-    <li><a href="contact.html">Contact</a></li>
-    <li><a href="mentions-legales.html">Mentions légales</a></li>
-</ul>
-</nav>
- </header>
+        <a href="index.html" class="marque">
+            <img src="assets/icons/logo-eclair.svg" alt="" class="marque__logo">
+            <span class="marque__nom">Haute Tension</span>
+        </a>
 
+        <button popovertarget="menu-principal" popovertargetaction="toggle" class="menu-principal" aria-label="Ouvrir le menu">
+            <img src="assets/icons/menu.svg" alt="">
+        </button>
 
+        <nav id="menu-principal" class="Menu" popover aria-label="Menu principal">
+            <div class="Menu__entete">
+                <a href="index.html" class="marque">
+                    <img src="assets/icons/logo-eclair.svg" alt="" class="marque__logo">
+                    <span class="marque__nom">Haute Tension</span>
+                </a>
+                <button popovertarget="menu-principal" popovertargetaction="hide" class="Menu__fermer" aria-label="Fermer le menu">
+                    <img src="assets/icons/fermer.svg" alt="" class="Menu__fermer-icone">
+                </button>
+            </div>
+            <ul class="menu__liste">
+                <li><a href="concerts.html" class="menu__lien">La programmation</a></li>
+                <li><a href="la-salle.html" class="menu__lien" aria-current="page">La salle</a></li>
+                <li><a href="contact.html" class="menu__lien">Contact</a></li>
+                <li><a href="mentions-legales.html" class="menu__lien">Mentions légales</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<main>
-<nav aria-label="Fil d'Ariane">
-  <ol>
-    <li><a href="/index.html">Accueil</a></li>
-    <li><a href="/la-salle.html">La salle</a></li>
-  </ol>
-</nav>
-<h1>La salle</h1>
-<p>Haute Tension est une salle de musiques actuelles associative, installée depuis 2010 dans l’ancienne centrale électrique de Valentigney : 60 concerts par an, six studios de répétition et une école de musique.</p>
-<video width="320" height="240" controls>
-  <source src="medias\video\video.mp4" type="video/mp4">
-</video>
+<main class="contenu">
+    <nav class="ariane" aria-label="Fil d’Ariane">
+        <ol>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="la-salle.html" aria-current="page">La salle</a></li>
+        </ol>
+    </nav>
 
-<section>
-    <h2>Notre histoire</h2>
-    <p>Pendant trente ans, la centrale a fourni l’électricité des usines de la vallée. Fermée en 1992, elle a été rachetée par la commune, puis confiée à une association de musiciens qui cherchaient un lieu pour répéter.</p>
-<p>Les premiers concerts se donnaient au milieu des turbines. Après trois ans de travaux, la salle a rouvert en 2010 avec une acoustique pensée pour les musiques amplifiées, et une vraie scène.</p>
-<div><cite>« Ici, l’électricité a toujours fait du bruit. On a juste changé de fréquence. »</cite>
-<p>— Sandrine Marchal, directrice</p></div>
-</section>
+    <h1>La salle</h1>
+    <p class="intro__texte">Haute Tension est une salle de musiques actuelles associative, installée depuis 2010 dans l’ancienne centrale électrique de Valentigney : 60 concerts par an, six studios de répétition et une école de musique.</p>
 
-<section>L’équipe</section>
-<ul>
-<li>
-    <h3>Sandrine Marchal</h3>
-        <p>Directrice</p>
-</li>
-<li>
-    <h3>Yanis Belkacem </h3>
-        <p>Programmateur</p>
-</li>
-<li>
-    <h3>Claire Petitjean </h3>
-        <p>Responsable de l’action culturelle</p>
-</li>
-</ul>
+    <video class="video" controls preload="metadata" width="1280" height="720">
+        <source src="medias/video/video.mp4" type="video/mp4">
+    </video>
 
-<h2>Nos partenaires</h2>
-<ul>
-    <li>
-<img src="medias\radio-vallee-frankreich.webp" alt="Radio Vallée FM" width="150" height=""></img>
-</li>
-<li>
-<img src="medias\logo-brasserie-centrale.avif" alt="Brasserie de la Centrale" width="150" height=""></img>
-</li>
-<li>
-<img src="medias\ecole-croche-pied.avif" alt="École de musique Croche-Pied" width="150" height=""></img>
-</li>
-<li>
-<img src="medias\lycee-metiers.avif" alt="Lycée des Métiers du Son" width="150" height=""></img>
-</li>
+    <section class="bloc">
+        <h2>Notre histoire</h2>
+        <p>Pendant trente ans, la centrale a fourni l’électricité des usines de la vallée. Fermée en 1992, elle a été rachetée par la commune, puis confiée à une association de musiciens qui cherchaient un lieu pour répéter.</p>
+        <p>Les premiers concerts se donnaient au milieu des turbines. Après trois ans de travaux, la salle a rouvert en 2010 avec une acoustique pensée pour les musiques amplifiées, et une vraie scène.</p>
+        <figure class="citation">
+            <blockquote>
+                <p>« Ici, l’électricité a toujours fait du bruit. On a juste changé de fréquence. »</p>
+            </blockquote>
+            <figcaption>— Sandrine Marchal, directrice</figcaption>
+        </figure>
+    </section>
 
-</ul>
-    </main>
+    <section class="bloc">
+        <h2>L’équipe</h2>
+        <ul class="equipe">
+            <li>
+                <h3>Sandrine Marchal</h3>
+                <p>Directrice</p>
+            </li>
+            <li>
+                <h3>Yanis Belkacem</h3>
+                <p>Programmateur</p>
+            </li>
+            <li>
+                <h3>Claire Petitjean</h3>
+                <p>Responsable de l’action culturelle</p>
+            </li>
+        </ul>
+    </section>
 
+    <section class="bloc">
+        <h2>Nos partenaires</h2>
+        <ul class="partenaires">
+            <li><img src="medias/radio.avif" alt="Radio Vallée FM" width="260" height="180" loading="lazy"></li>
+            <li><img src="medias/logo-brasserie-centrale.avif" alt="Brasserie de la Centrale" width="260" height="180" loading="lazy"></li>
+            <li><img src="medias/ecole-croche-pied.avif" alt="École de musique Croche-Pied" width="260" height="180" loading="lazy"></li>
+            <li><img src="medias/lycee-metiers.avif" alt="Lycée des Métiers du Son" width="260" height="180" loading="lazy"></li>
+        </ul>
+    </section>
+</main>
 
-    <footer>
-    <img src="assets\icons\logo-eclair.svg"></img>
-<p>Haute Tension</p>
-    <h2>Salle de musiques actuelles</h2>
-    <p>3 rue de la Centrale, 25700 Valentigney</p>
-    <p>billetterie du mardi au vendredi, 14 h – 18 h · les soirs de concert dès l’ouverture des portes</p>
-    <img src="assets/icons/courriel.svg"></img><p>billetterie@haute-tension.fr</p>
-    <img src="assets\icons\telephone.svg"></img><p>03 53 01 00 55</p>
-<ul>
-    <li><a href="concerts.html">La programmation</a></li>
-    <li><a href="la-salle.html">La salle</a></li>
-    <li><a href="contact.html">Contact</a></li>
-    <li><a href="mentions-legales.html">Mentions légales</a></li>
-</ul>
-<p>© 2027 Haute Tension — association loi 1901</p>
+<div class="vague vague--vers-fonce"></div>
 
-</footer>
+    <footer class="pied">
+        <div class="pied__marque">
+            <img src="assets/icons/logo-eclair.svg" alt="">
+            <p class="pied__nom">Haute Tension</p>
+        </div>
+
+        <div class="pied__infos">
+            <h2 class="pied__sous-titre">Salle de musiques actuelles</h2>
+            <p>3 rue de la Centrale, 25700 Valentigney</p>
+            <p>billetterie du mardi au vendredi, 14 h – 18 h · les soirs de concert dès l’ouverture des portes</p>
+        </div>
+
+        <ul class="pied__contacts">
+            <li class="pied__contact">
+                <img src="assets/icons/courriel.svg" alt="Courriel :">
+                <a href="mailto:billetterie@haute-tension.fr" class="pied__lien">billetterie@haute-tension.fr</a>
+            </li>
+            <li class="pied__contact">
+                <img src="assets/icons/telephone.svg" alt="Téléphone :">
+                <a href="tel:+33353010055" class="pied__lien">03 53 01 00 55</a>
+            </li>
+        </ul>
+
+        <ul class="pied__liens">
+            <li><a href="concerts.html" class="pied__lien">La programmation</a></li>
+            <li><a href="la-salle.html" class="pied__lien">La salle</a></li>
+            <li><a href="contact.html" class="pied__lien">Contact</a></li>
+            <li><a href="mentions-legales.html" class="pied__lien">Mentions légales</a></li>
+        </ul>
+
+        <p class="pied__copyright">© 2027 Haute Tension — association loi 1901</p>
+    </footer>
 
 </body>
 </html>

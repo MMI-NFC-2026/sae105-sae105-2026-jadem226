@@ -3,172 +3,223 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Haute Tension</title>
+    <title>La programmation — Haute Tension</title>
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+
     <header class="entete">
-<a href="index.html"><img src="assets\icons\logo-eclair.svg"></img></a>
-<p>Haute Tension</p>
-        <button popovertarget="menu-principal" popovertargetaction="toggle"><img src="assets/icons/menu.svg" alt=""></button>
-<nav id="menu-principal" class="Menu" popover>
-    <a href="index.html"><img src="assets\icons\logo-eclair.svg"></img></a>
-<p>Haute Tension</p>
-<button popovertarget="menu-principal" popovertargetaction="hide"><img src="assets\icons\fermer.svg"></img> </button>
-    <ul>
-    <li><a href="concerts.html">La programmation</a></li>
-    <li><a href="la-salle.html">La salle</a></li>
-    <li><a href="contact.html">Contact</a></li>
-    <li><a href="mentions-legales.html">Mentions légales</a></li>
-</ul>
-</nav>
- </header>
+        <a href="index.html" class="marque">
+            <img src="assets/icons/logo-eclair.svg" alt="" class="marque__logo">
+            <span class="marque__nom">Haute Tension</span>
+        </a>
 
+        <button popovertarget="menu-principal" popovertargetaction="toggle" class="menu-principal" aria-label="Ouvrir le menu">
+            <img src="assets/icons/menu.svg" alt="">
+        </button>
 
-<main>
-<nav aria-label="Fil d'Ariane">
-  <ol>
-    <li><a href="/index.html">Accueil</a></li>
-    <li><a href="/concerts.html">La programmation</a></li>
-  </ol>
-</nav>
-<h1>La programmation</h1>
-<p>Grande salle : 400 places debout. Club : 120 places, en partie assises. Tarif réduit pour les moins de 25 ans, les demandeurs d’emploi et les adhérents.</p>
-<section>
-    <h2>Filtrer la programmation</h2>
+        <nav id="menu-principal" class="Menu" popover aria-label="Menu principal">
+            <div class="Menu__entete">
+                <a href="index.html" class="marque">
+                    <img src="assets/icons/logo-eclair.svg" alt="" class="marque__logo">
+                    <span class="marque__nom">Haute Tension</span>
+                </a>
+                <button popovertarget="menu-principal" popovertargetaction="hide" class="Menu__fermer" aria-label="Fermer le menu">
+                    <img src="assets/icons/fermer.svg" alt="" class="Menu__fermer-icone">
+                </button>
+            </div>
+            <ul class="menu__liste">
+                <li><a href="concerts.html" class="menu__lien" aria-current="page">La programmation</a></li>
+                <li><a href="la-salle.html" class="menu__lien">La salle</a></li>
+                <li><a href="contact.html" class="menu__lien">Contact</a></li>
+                <li><a href="mentions-legales.html" class="menu__lien">Mentions légales</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <label for="style-select">Style</label>
-    <select name="style">
-        <option value="all">Tous</option>
-        <option value="">Rock</option>
-        <option value="">Électro</option>
-        <option value="">Rap</option>
-        <option value="">Chanson</option>
-         <option value="">Jazz</option>
-    </select>
+<main class="contenu">
+    <nav class="ariane" aria-label="Fil d’Ariane">
+        <ol>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="concerts.html" aria-current="page">La programmation</a></li>
+        </ol>
+    </nav>
 
-     <label for="mois-select">Mois</label>
-    <select name="mois">
-        <option value="">Janvier 2027</option>
-        <option value="">Février 2027</option>
-    </select>
+    <h1>La programmation</h1>
+    <p class="intro__texte">Grande salle : 400 places debout. Club : 120 places, en partie assises. Tarif réduit pour les moins de 25 ans, les demandeurs d’emploi et les adhérents.</p>
 
-    <button>Filtrer</button>
-</section>
+    <form class="filtres">
+        <fieldset class="filtres__groupe">
+            <legend class="filtres__titre">Filtrer la programmation</legend>
 
-<section>
-    <h2>6 concerts en janvier et février</h2>
-    
-    <ul>
-<li>
-    <article>
-    <img src="medias/item-1-les-abeilles-electriques.avif" alt="une guitariste sur scène, lumières chaudes" width="600" height=""></img>
-    <p>Rock</p>
-    <h3>Les Abeilles Électriques</h3>
-    <dl>
-        <dt><img src="assets\icons\calendrier.svg"></img></dt>
-        <dd>Ven. 15 janv. · 20 h 30</dd>
-        <dt><img src="assets\icons\map-pin.svg"></img></dt>
-        <dd>Grande salle · 18 €</dd>
-    </dl>
-    </article>
-</li>
+            <div class="champ">
+                <label for="style-select">Style</label>
+                <select id="style-select" name="style">
+                    <option value="tous">Tous</option>
+                    <option value="rock">Rock</option>
+                    <option value="electro">Électro</option>
+                    <option value="rap">Rap</option>
+                    <option value="chanson">Chanson</option>
+                    <option value="jazz">Jazz</option>
+                </select>
+            </div>
 
+            <div class="champ">
+                <label for="mois-select">Mois</label>
+                <select id="mois-select" name="mois">
+                    <option value="2027-01">Janvier 2027</option>
+                    <option value="2027-02">Février 2027</option>
+                </select>
+            </div>
 
-<li>
-    <article>
-    <img src="medias/item-2-nila.avif" alt="des machines et des synthétiseurs éclairés" width="600" height=""></img>
-    <p>Électro</p>
-    <h3>Nila</h3>
-    <dl>
-        <dt><img src="assets\icons\calendrier.svg"></img></dt>
-        <dd>Sam. 16 janv. · 22 h</dd>
-        <dt><img src="assets\icons\map-pin.svg"></img></dt>
-        <dd>Grande salle · 15 €</dd>
-    </dl>
-    </article>
-</li>
+            <button type="submit" class="bouton">Filtrer</button>
+        </fieldset>
+    </form>
 
-<li>
-    <article>
-    <img src="medias/item-3-kassim-et-la-fanfare-du-nord.avif" alt="des cuivres sur scène" width="600" height=""></img>
-    <p>Jazz</p>
-    <h3>Kassim et la Fanfare du Nord</h3>
-    <dl>
-        <dt><img src="assets\icons\calendrier.svg"></img></dt>
-        <dd>Jeu. 21 janv. · 20 h</dd>
-        <dt><img src="assets\icons\map-pin.svg"></img></dt>
-        <dd>Club · 12 €</dd>
-    </dl>
-    </article>
-</li>
+    <section class="bloc">
+        <h2>6 concerts en janvier et février</h2>
 
-<li>
-    <article>
-    <img src="medias/item-4-tremplin-jeunes-talents.avif" alt="un jeune groupe en répétition" width="600" height=""></img>
-    <p>Tous styles</p>
-    <h3>Tremplin jeunes talents</h3>
-    <dl>
-        <dt><img src="assets\icons\calendrier.svg"></img></dt>
-        <dd>Sam. 23 janv. · 19 h</dd>
-        <dt><img src="assets\icons\map-pin.svg"></img></dt>
-        <dd>Grande salle · gratuit</dd>
-    </dl>
-    </article>
-</li>
+        <ul class="concerts__liste">
+            <li>
+            <article class="carte">
+                <a href="les-abeilles-electriques.html" class="carte__lien">
+                <img src="medias/item-1-les-abeilles-electriques.avif" alt="une guitariste sur scène, lumières chaudes" class="carte__image" width="600" height="400" loading="lazy">
+                <div>
+                    <p class="etiquette">Rock</p>
+                    <h3>Les Abeilles Électriques</h3>
+                    <dl>
+                        <dt><img src="assets/icons/calendrier.svg" alt="Date :" class="carte__icone"></dt>
+                        <dd>Ven. 15 janv. · 20 h 30</dd>
+                        <dt><img src="assets/icons/map-pin.svg" alt="Lieu et tarif :" class="carte__icone"></dt>
+                        <dd>Grande salle · 18 €</dd>
+                    </dl>
+                </div>
+                </a>
+            </article>
+            </li>
+            <li>
+            <article class="carte">
+                <a href="nila.html" class="carte__lien">
+                <img src="medias/item-2-nila.avif" alt="des machines et des synthétiseurs éclairés" class="carte__image" width="600" height="400" loading="lazy">
+                <div>
+                    <p class="etiquette">Électro</p>
+                    <h3>Nila</h3>
+                    <dl>
+                        <dt><img src="assets/icons/calendrier.svg" alt="Date :" class="carte__icone"></dt>
+                        <dd>Sam. 16 janv. · 22 h</dd>
+                        <dt><img src="assets/icons/map-pin.svg" alt="Lieu et tarif :" class="carte__icone"></dt>
+                        <dd>Grande salle · 15 €</dd>
+                    </dl>
+                </div>
+                </a>
+            </article>
+            </li>
+            <li>
+            <article class="carte">
+                
+                <img src="medias/item-3-kassim-et-la-fanfare-du-nord.avif" alt="des cuivres sur scène" class="carte__image" width="600" height="400" loading="lazy">
+                <div>
+                    <p class="etiquette">Jazz</p>
+                    <h3>Kassim et la Fanfare du Nord</h3>
+                    <dl>
+                        <dt><img src="assets/icons/calendrier.svg" alt="Date :" class="carte__icone"></dt>
+                        <dd>Jeu. 21 janv. · 20 h</dd>
+                        <dt><img src="assets/icons/map-pin.svg" alt="Lieu et tarif :" class="carte__icone"></dt>
+                        <dd>Club · 12 €</dd>
+                    </dl>
+                </div>
+                
+            </article>
+            </li>
+            <li>
+            <article class="carte">
+                
+                <img src="medias/item-4-tremplin-jeunes-talents.avif" alt="un jeune groupe en répétition" class="carte__image" width="600" height="400" loading="lazy">
+                <div>
+                    <p class="etiquette">Tous styles</p>
+                    <h3>Tremplin jeunes talents</h3>
+                    <dl>
+                        <dt><img src="assets/icons/calendrier.svg" alt="Date :" class="carte__icone"></dt>
+                        <dd>Sam. 23 janv. · 19 h</dd>
+                        <dt><img src="assets/icons/map-pin.svg" alt="Lieu et tarif :" class="carte__icone"></dt>
+                        <dd>Grande salle · gratuit</dd>
+                    </dl>
+                </div>
+                
+            </article>
+            </li>
+            <li>
+            <article class="carte">
+                
+                <img src="medias/item-5-mira-loup.avif" alt="une chanteuse au micro, lumière douce" class="carte__image" width="600" height="400" loading="lazy">
+                <div>
+                    <p class="etiquette">Chanson</p>
+                    <h3>Mira Loup</h3>
+                    <dl>
+                        <dt><img src="assets/icons/calendrier.svg" alt="Date :" class="carte__icone"></dt>
+                        <dd>Ven. 29 janv. · 20 h 30</dd>
+                        <dt><img src="assets/icons/map-pin.svg" alt="Lieu et tarif :" class="carte__icone"></dt>
+                        <dd>Club · 14 €</dd>
+                    </dl>
+                </div>
+                
+            </article>
+            </li>
+            <li>
+            <article class="carte">
+                
+                <img src="medias/item-6-bruit-blanc.avif" alt="un rappeur et une foule en contre-jour" class="carte__image" width="600" height="400" loading="lazy">
+                <div>
+                    <p class="etiquette">Rap</p>
+                    <h3>Bruit Blanc</h3>
+                    <dl>
+                        <dt><img src="assets/icons/calendrier.svg" alt="Date :" class="carte__icone"></dt>
+                        <dd>Sam. 6 févr. · 21 h</dd>
+                        <dt><img src="assets/icons/map-pin.svg" alt="Lieu et tarif :" class="carte__icone"></dt>
+                        <dd>Grande salle · 20 €</dd>
+                    </dl>
+                </div>
+                
+            </article>
+            </li>
+        </ul>
+    </section>
+</main>
 
-<li>
-    <article>
-    <img src="medias/item-5-mira-loup.avif" alt="une chanteuse au micro, lumière douce" width="600" height=""></img>
-    <p>Chanson</p>
-    <h3>Mira Loup</h3>
-    <dl>
-        <dt><img src="assets\icons\calendrier.svg"></img></dt>
-        <dd>Ven. 29 janv. · 20 h 30</dd>
-        <dt><img src="assets\icons\map-pin.svg"></img></dt>
-        <dd>Club · 14 €</dd>
-    </dl>
-    </article>
-</li>
+<div class="vague vague--vers-fonce"></div>
 
-<li>
-    <article>
-    <img src="medias/item-6-bruit-blanc.avif" alt="un rappeur et une foule en contre-jour" width="600" height=""></img>
-    <p>Rap</p>
-    <h3>Bruit Blanc</h3>
-    <dl>
-        <dt><img src="assets\icons\calendrier.svg"></img></dt>
-        <dd>Sam. 6 févr. · 21 h</dd>
-        <dt><img src="assets\icons\map-pin.svg"></img></dt>
-        <dd>Grande salle · 20 €</dd>
-    </dl>
-    </article>
-</li>
-    </ul>    
-</section>
+    <footer class="pied">
+        <div class="pied__marque">
+            <img src="assets/icons/logo-eclair.svg" alt="">
+            <p class="pied__nom">Haute Tension</p>
+        </div>
 
+        <div class="pied__infos">
+            <h2 class="pied__sous-titre">Salle de musiques actuelles</h2>
+            <p>3 rue de la Centrale, 25700 Valentigney</p>
+            <p>billetterie du mardi au vendredi, 14 h – 18 h · les soirs de concert dès l’ouverture des portes</p>
+        </div>
 
-    </main>
+        <ul class="pied__contacts">
+            <li class="pied__contact">
+                <img src="assets/icons/courriel.svg" alt="Courriel :">
+                <a href="mailto:billetterie@haute-tension.fr" class="pied__lien">billetterie@haute-tension.fr</a>
+            </li>
+            <li class="pied__contact">
+                <img src="assets/icons/telephone.svg" alt="Téléphone :">
+                <a href="tel:+33353010055" class="pied__lien">03 53 01 00 55</a>
+            </li>
+        </ul>
 
+        <ul class="pied__liens">
+            <li><a href="concerts.html" class="pied__lien">La programmation</a></li>
+            <li><a href="la-salle.html" class="pied__lien">La salle</a></li>
+            <li><a href="contact.html" class="pied__lien">Contact</a></li>
+            <li><a href="mentions-legales.html" class="pied__lien">Mentions légales</a></li>
+        </ul>
 
-
-    <footer>
-    <img src="assets\icons\logo-eclair.svg"></img>
-<p>Haute Tension</p>
-    <h2>Salle de musiques actuelles</h2>
-    <p>3 rue de la Centrale, 25700 Valentigney</p>
-    <p>billetterie du mardi au vendredi, 14 h – 18 h · les soirs de concert dès l’ouverture des portes</p>
-    <img src="assets/icons/courriel.svg"></img><p>billetterie@haute-tension.fr</p>
-    <img src="assets\icons\telephone.svg"></img><p>03 53 01 00 55</p>
-<ul>
-    <li><a href="concerts.html">La programmation</a></li>
-    <li><a href="la-salle.html">La salle</a></li>
-    <li><a href="contact.html">Contact</a></li>
-    <li><a href="mentions-legales.html">Mentions légales</a></li>
-</ul>
-<p>© 2027 Haute Tension — association loi 1901</p>
-
-</footer>
+        <p class="pied__copyright">© 2027 Haute Tension — association loi 1901</p>
+    </footer>
 
 </body>
 </html>

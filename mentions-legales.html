@@ -3,80 +3,104 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Haute Tension</title>
+    <title>Mentions légales — Haute Tension</title>
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+
     <header class="entete">
-<a href="index.html"><img src="assets\icons\logo-eclair.svg"></img></a>
-<p>Haute Tension</p>
-        <button popovertarget="menu-principal" popovertargetaction="toggle"><img src="assets/icons/menu.svg" alt=""></button>
-<nav id="menu-principal" class="Menu" popover>
-   <a href="index.html"><img src="assets\icons\logo-eclair.svg"></img></a>
-<p>Haute Tension</p>
-<button popovertarget="menu-principal" popovertargetaction="hide"><img src="assets\icons\fermer.svg"></img> </button>
-    <ul>
-    <li><a href="concerts.html">La programmation</a></li>
-    <li><a href="la-salle.html">La salle</a></li>
-    <li><a href="contact.html">Contact</a></li>
-    <li><a href="mentions-legales.html">Mentions légales</a></li>
-</ul>
-</nav>
- </header>
+        <a href="index.html" class="marque">
+            <img src="assets/icons/logo-eclair.svg" alt="" class="marque__logo">
+            <span class="marque__nom">Haute Tension</span>
+        </a>
 
+        <button popovertarget="menu-principal" popovertargetaction="toggle" class="menu-principal" aria-label="Ouvrir le menu">
+            <img src="assets/icons/menu.svg" alt="">
+        </button>
 
+        <nav id="menu-principal" class="Menu" popover aria-label="Menu principal">
+            <div class="Menu__entete">
+                <a href="index.html" class="marque">
+                    <img src="assets/icons/logo-eclair.svg" alt="" class="marque__logo">
+                    <span class="marque__nom">Haute Tension</span>
+                </a>
+                <button popovertarget="menu-principal" popovertargetaction="hide" class="Menu__fermer" aria-label="Fermer le menu">
+                    <img src="assets/icons/fermer.svg" alt="" class="Menu__fermer-icone">
+                </button>
+            </div>
+            <ul class="menu__liste">
+                <li><a href="concerts.html" class="menu__lien">La programmation</a></li>
+                <li><a href="la-salle.html" class="menu__lien">La salle</a></li>
+                <li><a href="contact.html" class="menu__lien">Contact</a></li>
+                <li><a href="mentions-legales.html" class="menu__lien" aria-current="page">Mentions légales</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<main>
-<nav aria-label="Fil d'Ariane">
-  <ol>
-    <li><a href="/index.html">Accueil</a></li>
-    <li><a href="/mentions-legales.html">Mentions légales</a></li>
-  </ol>
-</nav>
+<main class="contenu contenu--mentions">
+    <nav class="ariane" aria-label="Fil d’Ariane">
+        <ol>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="mentions-legales.html" aria-current="page">Mentions légales</a></li>
+        </ol>
+    </nav>
 
-<h1>Mentions légales </h1>
+    <h1>Mentions légales</h1>
 
-<section>
-    <article>
-<h2>Éditeur du site</h2>
-<p>Association Haute Tension, loi 1901, 3 rue de la Centrale, 25700 Valentigney. Directrice de la publication : Sandrine Marchal.</p>
-</article>
-<article>
-<h2>Hébergement</h2>
-<p>[À compléter : l’hébergeur réel de votre site, son adresse.]</p>
-</article>
-<article>
-<h2>Données personnelles</h2>
-<p>Les données du formulaire de contact servent uniquement à répondre à votre demande. Elles ne sont ni cédées ni conservées au-delà d’un an. Vous pouvez demander leur suppression à billetterie@haute-tension.fr.</p>
-</article>
-<article>
-<h2>Crédits</h2>
-<p>Site réalisé par Jade MARTIN, étudiante en BUT MMI, dans le cadre d’une SAÉ — client fictif. 
-    Photographies :  ,Unsplash. 
-    Vidéo : [auteur, Pexels]. Polices : [noms et licence]. Icônes : Lucide (licence ISC).</p>
-</article>
-</section>
-    </main>
+    <section class="bloc bloc--serre">
+        <h2>Éditeur du site</h2>
+        <p>Association Haute Tension, loi 1901, 3 rue de la Centrale, 25700 Valentigney. Directrice de la publication : Sandrine Marchal.</p>
+    </section>
+    <section class="bloc bloc--serre">
+        <h2>Hébergement</h2>
+        <p>[À compléter : l’hébergeur réel de votre site, son adresse.]</p>
+    </section>
+    <section class="bloc bloc--serre">
+        <h2>Données personnelles</h2>
+        <p>Les données du formulaire de contact servent uniquement à répondre à votre demande. Elles ne sont ni cédées ni conservées au-delà d’un an. Vous pouvez demander leur suppression à billetterie@haute-tension.fr.</p>
+    </section>
+    <section class="bloc bloc--serre">
+        <h2>Crédits</h2>
+        <p>Site réalisé par Jade MARTIN, étudiante en BUT MMI, dans le cadre d’une SAÉ — client fictif.
+            Photographies :  ,Unsplash.
+            Vidéo : [auteur, Pexels]. Polices : [noms et licence]. Icônes : Lucide (licence ISC).</p>
+    </section>
+</main>
 
+<div class="vague vague--vers-fonce"></div>
 
+    <footer class="pied">
+        <div class="pied__marque">
+            <img src="assets/icons/logo-eclair.svg" alt="">
+            <p class="pied__nom">Haute Tension</p>
+        </div>
 
-    <footer>
-    <img src="assets\icons\logo-eclair.svg"></img>
-<p>Haute Tension</p>
-    <h2>Salle de musiques actuelles</h2>
-    <p>3 rue de la Centrale, 25700 Valentigney</p>
-    <p>billetterie du mardi au vendredi, 14 h – 18 h · les soirs de concert dès l’ouverture des portes</p>
-    <img src="assets/icons/courriel.svg"></img><p>billetterie@haute-tension.fr</p>
-    <img src="assets\icons\telephone.svg"></img><p>03 53 01 00 55</p>
-<ul>
-    <li><a href="concerts.html">La programmation</a></li>
-    <li><a href="la-salle.html">La salle</a></li>
-    <li><a href="contact.html">Contact</a></li>
-    <li><a href="mentions-legales.html">Mentions légales</a></li>
-</ul>
-<p>© 2027 Haute Tension — association loi 1901</p>
+        <div class="pied__infos">
+            <h2 class="pied__sous-titre">Salle de musiques actuelles</h2>
+            <p>3 rue de la Centrale, 25700 Valentigney</p>
+            <p>billetterie du mardi au vendredi, 14 h – 18 h · les soirs de concert dès l’ouverture des portes</p>
+        </div>
 
-</footer>
+        <ul class="pied__contacts">
+            <li class="pied__contact">
+                <img src="assets/icons/courriel.svg" alt="Courriel :">
+                <a href="mailto:billetterie@haute-tension.fr" class="pied__lien">billetterie@haute-tension.fr</a>
+            </li>
+            <li class="pied__contact">
+                <img src="assets/icons/telephone.svg" alt="Téléphone :">
+                <a href="tel:+33353010055" class="pied__lien">03 53 01 00 55</a>
+            </li>
+        </ul>
+
+        <ul class="pied__liens">
+            <li><a href="concerts.html" class="pied__lien">La programmation</a></li>
+            <li><a href="la-salle.html" class="pied__lien">La salle</a></li>
+            <li><a href="contact.html" class="pied__lien">Contact</a></li>
+            <li><a href="mentions-legales.html" class="pied__lien">Mentions légales</a></li>
+        </ul>
+
+        <p class="pied__copyright">© 2027 Haute Tension — association loi 1901</p>
+    </footer>
 
 </body>
 </html>

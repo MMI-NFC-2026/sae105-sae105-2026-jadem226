@@ -9,151 +9,181 @@
 <body>
 
     <header class="entete">
-        <div class="marque">
-<a href="index.html"><img src="assets\icons\logo-eclair.svg"></img></a>
-<p>Haute Tension</p>
-</div>
+        <a href="index.html" class="marque">
+            <img src="assets/icons/logo-eclair.svg" alt="" class="marque__logo">
+            <span class="marque__nom">Haute Tension</span>
+        </a>
 
-        <button popovertarget="menu-principal" popovertargetaction="toggle" class="menu-principal"><img src="assets/icons/menu.svg" alt=""></button>
-<nav id="menu-principal" class="Menu" popover>
-    <a href="index.html"><img src="assets\icons\logo-eclair.svg" class="menulogo"></img></a>
-<p>Haute Tension</p>
-<button popovertarget="menu-principal" popovertargetaction="hide" class="Menu__fermer"><img src="assets\icons\fermer.svg"></img> </button>
-    <ul>
-    <li><a href="concerts.html">La programmation</a></li>
-    <li><a href="la-salle.html">La salle</a></li>
-    <li><a href="contact.html">Contact</a></li>
-    <li><a href="mentions-legales.html">Mentions légales</a></li>
-</ul>
-</nav>
- </header>
+        <button popovertarget="menu-principal" popovertargetaction="toggle" class="menu-principal" aria-label="Ouvrir le menu">
+            <img src="assets/icons/menu.svg" alt="">
+        </button>
+
+        <nav id="menu-principal" class="Menu" popover aria-label="Menu principal">
+            <div class="Menu__entete">
+                <a href="index.html" class="marque">
+                    <img src="assets/icons/logo-eclair.svg" alt="" class="marque__logo">
+                    <span class="marque__nom">Haute Tension</span>
+                </a>
+                <button popovertarget="menu-principal" popovertargetaction="hide" class="Menu__fermer" aria-label="Fermer le menu">
+                    <img src="assets/icons/fermer.svg" alt="" class="Menu__fermer-icone">
+                </button>
+            </div>
+            <ul class="menu__liste">
+                <li><a href="concerts.html" class="menu__lien">La programmation</a></li>
+                <li><a href="la-salle.html" class="menu__lien">La salle</a></li>
+                <li><a href="contact.html" class="menu__lien">Contact</a></li>
+                <li><a href="mentions-legales.html" class="menu__lien">Mentions légales</a></li>
+            </ul>
+        </nav>
+    </header>
 
 <main>
     <section class="accroche">
-        <p class="etiquette"> Salle de musiques actuelles</p>
+        <p class="etiquette">Salle de musiques actuelles</p>
         <h1>Du son, de la sueur, et la scène à deux mètres.</h1>
-   
-    <p class="accroche-texte"> Dans une ancienne centrale électrique, une salle de 400 places qui accueille chaque saison 60 concerts, des groupes de la région aux tournées européennes.</p>
-    <a href="concerts.html"><button class="bouton">Voir la programmation</button></a>
-    <img src="medias/accroche.avif" alt="" width="" height=""></img>
+        <p class="accroche-texte">Dans une ancienne centrale électrique, une salle de 400 places qui accueille chaque saison 60 concerts, des groupes de la région aux tournées européennes.</p>
+        <a href="concerts.html" class="bouton">Voir la programmation <img src="assets/icons/fleche-claire.svg" alt="" class="fleche"></a>
+        <img src="medias/accroche.avif" alt="" class="accroche__image" width="624" height="416">
     </section>
 
+    <div class="vague vague--vers-sections"></div>
+
     <section class="concerts">
-<h2>Les prochains concerts</h2>
-<p>Billets en vente à la billetterie, et sur place les soirs de concert dans la limite des places disponibles.</p>
+        <h2>Les prochains concerts</h2>
+        <p>Billets en vente à la billetterie, et sur place les soirs de concert dans la limite des places disponibles.</p>
 
+        <ul class="concerts__liste">
+            <li>
+            <article class="carte">
+                <a href="les-abeilles-electriques.html" class="carte__lien">
+                <img src="medias/item-1-les-abeilles-electriques.avif" alt="une guitariste sur scène, lumières chaudes" class="carte__image" width="600" height="400" loading="lazy">
+                <div>
+                    <p class="etiquette">Rock</p>
+                    <h3>Les Abeilles Électriques</h3>
+                    <dl>
+                        <dt><img src="assets/icons/calendrier.svg" alt="Date :" class="carte__icone"></dt>
+                        <dd>Ven. 15 janv. · 20 h 30</dd>
+                        <dt><img src="assets/icons/map-pin.svg" alt="Lieu et tarif :" class="carte__icone"></dt>
+                        <dd>Grande salle · 18 €</dd>
+                    </dl>
+                </div>
+                </a>
+            </article>
+            </li>
+            <li>
+            <article class="carte">
+                <a href="nila.html" class="carte__lien">
+                <img src="medias/item-2-nila.avif" alt="des machines et des synthétiseurs éclairés" class="carte__image" width="600" height="400" loading="lazy">
+                <div>
+                    <p class="etiquette">Électro</p>
+                    <h3>Nila</h3>
+                    <dl>
+                        <dt><img src="assets/icons/calendrier.svg" alt="Date :" class="carte__icone"></dt>
+                        <dd>Sam. 16 janv. · 22 h</dd>
+                        <dt><img src="assets/icons/map-pin.svg" alt="Lieu et tarif :" class="carte__icone"></dt>
+                        <dd>Grande salle · 15 €</dd>
+                    </dl>
+                </div>
+                </a>
+            </article>
+            </li>
+            <li>
+            <article class="carte">
+                
+                <img src="medias/item-3-kassim-et-la-fanfare-du-nord.avif" alt="des cuivres sur scène" class="carte__image" width="600" height="400" loading="lazy">
+                <div>
+                    <p class="etiquette">Jazz</p>
+                    <h3>Kassim et la Fanfare du Nord</h3>
+                    <dl>
+                        <dt><img src="assets/icons/calendrier.svg" alt="Date :" class="carte__icone"></dt>
+                        <dd>Jeu. 21 janv. · 20 h</dd>
+                        <dt><img src="assets/icons/map-pin.svg" alt="Lieu et tarif :" class="carte__icone"></dt>
+                        <dd>Club · 12 €</dd>
+                    </dl>
+                </div>
+                
+            </article>
+            </li>
+        </ul>
 
-    <ul>
-<li>
-    <article class="carte">
-        <a href="les-abeilles-electriques.html">
-    <img src="medias/item-1-les-abeilles-electriques.avif" alt="une guitariste sur scène, lumières chaudes" width="600" height=""></img>
-    <div>
-<p class="etiquette">Rock</p>
-    <h3>Les Abeilles Électriques</h3>
-    <dl>
-        <dt><img src="assets\icons\calendrier.svg"></img></dt>
-        <dd>Ven. 15 janv. · 20 h 30</dd>
-        <dt><img src="assets\icons\map-pin.svg"></img></dt>
-        <dd>Grande salle · 18 €</dd>
-    </dl>
-    </div>
-    </a>
-    </article>
-</li>
+        <a href="concerts.html" class="bouton2">Toute la programmation <img src="assets/icons/fleche.svg" alt="" class="fleche"></a>
+    </section>
 
+    <div class="vague vague--depuis-sections vague--vers-clair"></div>
 
-<li>
-    <article class="carte">
-        <a href="nila.html">
-    <img src="medias/item-2-nila.avif" alt="des machines et des synthétiseurs éclairés" width="600" height=""></img>
-     <div><p class="etiquette">Électro</p>
-    <h3>Nila</h3>
-    <dl>
-        <dt><img src="assets\icons\calendrier.svg"></img></dt>
-        <dd>Sam. 16 janv. · 22 h</dd>
-        <dt><img src="assets\icons\map-pin.svg"></img></dt>
-        <dd>Grande salle · 15 €</dd>
-    </dl>
-     </div>
-    </a>
-    </article>
-</li>
+    <section class="etapes">
+        <h2>Un soir de concert</h2>
+        <article class="etape">
+            <div>1</div>
+            <h3>Vous prenez votre billet</h3>
+            <p>À la billetterie, ou sur place le soir même s’il reste des places.</p>
+        </article>
+        <article class="etape">
+            <div>2</div>
+            <h3>Vous arrivez à l’ouverture</h3>
+            <p>Les portes ouvrent une heure avant. Le bar et le vestiaire aussi.</p>
+        </article>
+        <article class="etape">
+            <div>3</div>
+            <h3>Vous protégez vos oreilles</h3>
+            <p>Des bouchons vous attendent à l’entrée, gratuitement. Vos oreilles vous remercieront.</p>
+        </article>
+    </section>
 
-<li>
-    <article class="carte">
-    <img src="medias/item-3-kassim-et-la-fanfare-du-nord.avif" alt="des cuivres sur scène" width="600" height=""></img>
-     <div><p class="etiquette">Jazz</p>
-    <h3>Kassim et la Fanfare du Nord</h3>
-    <dl>
-        <dt><img src="assets\icons\calendrier.svg"></img></dt>
-        <dd>Jeu. 21 janv. · 20 h</dd>
-        <dt><img src="assets\icons\map-pin.svg"></img></dt>
-        <dd>Club · 12 €</dd>
-    </dl>
-     </div>
-    </article>
-</li>
-    </ul>
-    <button class="bouton2">Toute la programmation<img src="assets\icons\fleche.svg" class="fleche"></button>
-</section>
+    <div class="vague vague--vers-fonce"></div>
 
-<section class="etapes">
-<h2>Un soir de concert</h2>
-    <article class="etape">
-    <div>1</div>
-    <h3>Vous prenez votre billet</h3>
-    <p>À la billetterie, ou sur place le soir même s’il reste des places.</p>
-</article>
- <article class="etape">
-    <div>2</div>
-    <h3>Vous arrivez à l’ouverture</h3>
-    <p> Les portes ouvrent une heure avant. Le bar et le vestiaire aussi.</p>
-</article>
-<article class="etape">
-    <div>3</div>
-    <h3>Vous protégez vos oreilles</h3>
-    <p>Des bouchons vous attendent à l’entrée, gratuitement. Vos oreilles vous remercieront.</p>
-</article>
-</section>
+    <section class="temoignage">
+        <figure class="temoignage__contenu">
+            <blockquote>
+                <p>« J’ai joué ici pour la première fois au tremplin, à dix-sept ans. Cinq ans plus tard, je reviens en tête d’affiche. »</p>
+            </blockquote>
+            <figcaption>Nila, artiste électro</figcaption>
+        </figure>
+    </section>
 
-<section class="temoignage">
-<div>
-    <cite>« J’ai joué ici pour la première fois au tremplin, à dix-sept ans. Cinq ans plus tard, je reviens en tête d’affiche. »</cite>
-    <p>Nila, artiste électro</p>
-</div>
+    <div class="vague vague--depuis-fonce vague--vers-clair"></div>
 
-</section>
+    <section class="benevoles">
+        <h2>Devenir bénévole</h2>
+        <p>Accueil, bar, loges, affichage : 80 bénévoles font vivre la salle. En échange, vous assistez aux concerts, et vous découvrez l’envers du décor.</p>
+        <a href="contact.html" class="bouton">Rejoindre les bénévoles <img src="assets/icons/fleche-claire.svg" alt="" class="fleche"></a>
+    </section>
 
-<section class="benevoles">
-<h2>Devenir bénévole</h2>
-<p>Accueil, bar, loges, affichage : 80 bénévoles font vivre la salle. En échange, vous assistez aux concerts, et vous découvrez l’envers du décor.</p>
-<button class="bouton">Rejoindre les bénévoles <img src="assets\icons\fleche.svg" class="fleche"></button>
-</section>
+    <div class="vague vague--vers-fonce"></div>
+</main>
 
+    <footer class="pied">
+        <div class="pied__marque">
+            <img src="assets/icons/logo-eclair.svg" alt="">
+            <p class="pied__nom">Haute Tension</p>
+        </div>
 
+        <div class="pied__infos">
+            <h2 class="pied__sous-titre">Salle de musiques actuelles</h2>
+            <p>3 rue de la Centrale, 25700 Valentigney</p>
+            <p>billetterie du mardi au vendredi, 14 h – 18 h · les soirs de concert dès l’ouverture des portes</p>
+        </div>
 
-    </main>
+        <ul class="pied__contacts">
+            <li class="pied__contact">
+                <img src="assets/icons/courriel.svg" alt="Courriel :">
+                <a href="mailto:billetterie@haute-tension.fr" class="pied__lien">billetterie@haute-tension.fr</a>
+            </li>
+            <li class="pied__contact">
+                <img src="assets/icons/telephone.svg" alt="Téléphone :">
+                <a href="tel:+33353010055" class="pied__lien">03 53 01 00 55</a>
+            </li>
+        </ul>
 
-<footer class="pied">
-    <img src="assets\icons\logo-eclair.svg"></img>
-<p>Haute Tension</p>
-    <h2>Salle de musiques actuelles</h2>
-    <p>3 rue de la Centrale, 25700 Valentigney</p>
-    <p>billetterie du mardi au vendredi, 14 h – 18 h · les soirs de concert dès l’ouverture des portes</p>
-    <img src="assets/icons/courriel.svg"></img><p>billetterie@haute-tension.fr</p>
-    <img src="assets\icons\telephone.svg"></img><p>03 53 01 00 55</p>
-<ul>
-    <li><a href="concerts.html">La programmation</a></li>
-    <li><a href="la-salle.html">La salle</a></li>
-    <li><a href="contact.html">Contact</a></li>
-    <li><a href="mentions-legales.html">Mentions légales</a></li>
-</ul>
-<p>© 2027 Haute Tension — association loi 1901</p>
+        <ul class="pied__liens">
+            <li><a href="concerts.html" class="pied__lien">La programmation</a></li>
+            <li><a href="la-salle.html" class="pied__lien">La salle</a></li>
+            <li><a href="contact.html" class="pied__lien">Contact</a></li>
+            <li><a href="mentions-legales.html" class="pied__lien">Mentions légales</a></li>
+        </ul>
 
-</footer>
-
-
+        <p class="pied__copyright">© 2027 Haute Tension — association loi 1901</p>
+    </footer>
 
 </body>
 </html>
