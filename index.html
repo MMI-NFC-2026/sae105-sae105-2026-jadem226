@@ -8,16 +8,18 @@
 </head>
 <body>
 
-    <header>
+    <header class="entete">
+        <div class="marque">
 <a href="index.html"><img src="assets\icons\logo-eclair.svg"></img></a>
 <p>Haute Tension</p>
+</div>
 
-        <button popovertarget="menu-principal" popovertargetaction="toggle"><img src="assets/icons/menu.svg" alt=""></button>
+        <button popovertarget="menu-principal" popovertargetaction="toggle" class="menu-principal"><img src="assets/icons/menu.svg" alt=""></button>
 <nav id="menu-principal" class="Menu" popover>
-    <a href="index.html"><img src="assets\icons\logo-eclair.svg"></img></a>
+    <a href="index.html"><img src="assets\icons\logo-eclair.svg" class="menulogo"></img></a>
 <p>Haute Tension</p>
-<button popovertarget="menu-principal" popovertargetaction="hide"><img src="assets\icons\fermer.svg"></img> </button>
-    Menu<ul>
+<button popovertarget="menu-principal" popovertargetaction="hide" class="Menu__fermer"><img src="assets\icons\fermer.svg"></img> </button>
+    <ul>
     <li><a href="concerts.html">La programmation</a></li>
     <li><a href="la-salle.html">La salle</a></li>
     <li><a href="contact.html">Contact</a></li>
@@ -27,22 +29,27 @@
  </header>
 
 <main>
-    <section>
-        <p> Salle de musiques actuelles</p>
+    <section class="accroche">
+        <p class="etiquette"> Salle de musiques actuelles</p>
         <h1>Du son, de la sueur, et la scène à deux mètres.</h1>
    
-    <p> Dans une ancienne centrale électrique, une salle de 400 places qui accueille chaque saison 60 concerts, des groupes de la région aux tournées européennes.</p>
-    <a href="concerts.html"><button>Voir la programmation</button></a>
-    <img src="medias/accroche.avif" alt="" width="600" height=""></img>
+    <p class="accroche-texte"> Dans une ancienne centrale électrique, une salle de 400 places qui accueille chaque saison 60 concerts, des groupes de la région aux tournées européennes.</p>
+    <a href="concerts.html"><button class="bouton">Voir la programmation</button></a>
+    <img src="medias/accroche.avif" alt="" width="" height=""></img>
     </section>
 
-    <section>
+    <section class="concerts">
+<h2>Les prochains concerts</h2>
+<p>Billets en vente à la billetterie, et sur place les soirs de concert dans la limite des places disponibles.</p>
+
+
     <ul>
 <li>
-    <article>
+    <article class="carte">
         <a href="les-abeilles-electriques.html">
     <img src="medias/item-1-les-abeilles-electriques.avif" alt="une guitariste sur scène, lumières chaudes" width="600" height=""></img>
-    <p>Rock</p>
+    <div>
+<p class="etiquette">Rock</p>
     <h3>Les Abeilles Électriques</h3>
     <dl>
         <dt><img src="assets\icons\calendrier.svg"></img></dt>
@@ -50,16 +57,17 @@
         <dt><img src="assets\icons\map-pin.svg"></img></dt>
         <dd>Grande salle · 18 €</dd>
     </dl>
+    </div>
     </a>
     </article>
 </li>
 
 
 <li>
-    <article>
+    <article class="carte">
         <a href="nila.html">
     <img src="medias/item-2-nila.avif" alt="des machines et des synthétiseurs éclairés" width="600" height=""></img>
-    <p>Électro</p>
+     <div><p class="etiquette">Électro</p>
     <h3>Nila</h3>
     <dl>
         <dt><img src="assets\icons\calendrier.svg"></img></dt>
@@ -67,14 +75,15 @@
         <dt><img src="assets\icons\map-pin.svg"></img></dt>
         <dd>Grande salle · 15 €</dd>
     </dl>
+     </div>
     </a>
     </article>
 </li>
 
 <li>
-    <article>
+    <article class="carte">
     <img src="medias/item-3-kassim-et-la-fanfare-du-nord.avif" alt="des cuivres sur scène" width="600" height=""></img>
-    <p>Jazz</p>
+     <div><p class="etiquette">Jazz</p>
     <h3>Kassim et la Fanfare du Nord</h3>
     <dl>
         <dt><img src="assets\icons\calendrier.svg"></img></dt>
@@ -82,49 +91,51 @@
         <dt><img src="assets\icons\map-pin.svg"></img></dt>
         <dd>Club · 12 €</dd>
     </dl>
+     </div>
     </article>
 </li>
     </ul>
+    <button class="bouton2">Toute la programmation<img src="assets\icons\fleche.svg" class="fleche"></button>
 </section>
 
-<section>
-    <h2>Un soir de concert</h2>
-
-    <article>
+<section class="etapes">
+<h2>Un soir de concert</h2>
+    <article class="etape">
     <div>1</div>
     <h3>Vous prenez votre billet</h3>
     <p>À la billetterie, ou sur place le soir même s’il reste des places.</p>
 </article>
- <article>
+ <article class="etape">
     <div>2</div>
     <h3>Vous arrivez à l’ouverture</h3>
     <p> Les portes ouvrent une heure avant. Le bar et le vestiaire aussi.</p>
 </article>
-<article>
+<article class="etape">
     <div>3</div>
     <h3>Vous protégez vos oreilles</h3>
     <p>Des bouchons vous attendent à l’entrée, gratuitement. Vos oreilles vous remercieront.</p>
 </article>
 </section>
 
-<section>
+<section class="temoignage">
 <div>
     <cite>« J’ai joué ici pour la première fois au tremplin, à dix-sept ans. Cinq ans plus tard, je reviens en tête d’affiche. »</cite>
     <p>Nila, artiste électro</p>
 </div>
+
 </section>
 
-<section>
+<section class="benevoles">
 <h2>Devenir bénévole</h2>
 <p>Accueil, bar, loges, affichage : 80 bénévoles font vivre la salle. En échange, vous assistez aux concerts, et vous découvrez l’envers du décor.</p>
-<button>Rejoindre les bénévoles</button>
+<button class="bouton">Rejoindre les bénévoles <img src="assets\icons\fleche.svg" class="fleche"></button>
 </section>
 
 
 
     </main>
 
-<footer>
+<footer class="pied">
     <img src="assets\icons\logo-eclair.svg"></img>
 <p>Haute Tension</p>
     <h2>Salle de musiques actuelles</h2>
