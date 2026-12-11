@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Les Abeilles Électriques — Haute Tension</title>
     <link rel="stylesheet" href="css/styles.css">
+    <script src="src/js/carrousel.js" defer></script>
+    <script src="src/js/visionneuse.js" defer></script>
 </head>
 <body>
 
@@ -53,7 +55,7 @@
     </div>
 
     <figure class="fiche__figure">
-        <img src="medias/item-1-les-abeilles-electriques.avif" alt="une guitariste sur scène, lumières chaudes" width="624" height="416">
+        <a href="medias/item-1-les-abeilles-electriques.avif" class="photo-agrandir"><img src="medias/item-1-les-abeilles-electriques.avif" alt="une guitariste sur scène, lumières chaudes" width="624" height="416"></a>
         <figcaption>Les Abeilles Électriques en répétition, dans la salle du Club.</figcaption>
     </figure>
 
@@ -68,7 +70,7 @@
         </dl>
     </section>
 
-    <a href="contact.html" class="bouton">Réserver une place <img src="assets/icons/fleche-claire.svg" alt="" class="fleche"></a>
+    <a href="contact.html" class="bouton" data-reserver="les-abeilles-electriques">Réserver une place <img src="assets/icons/fleche-claire.svg" alt="" class="fleche"></a>
 
     <section class="bloc bloc--serre">
         <h2>Ce qui vous attend</h2>
@@ -88,31 +90,105 @@
     <section class="bloc bloc--serre">
         <h2>En images</h2>
         <div class="galerie">
-            <img src="medias/fiche-1-galerie-1.avif" alt="une batterie sur scène en contre-jour" width="400" height="400" loading="lazy">
-            <img src="medias/fiche-1-galerie-2.avif" alt="le public pendant un concert rock" width="400" height="400" loading="lazy">
+            <a href="medias/fiche-1-galerie-1.avif" class="photo-agrandir"><img src="medias/fiche-1-galerie-1.avif" alt="une batterie sur scène en contre-jour" width="400" height="400" loading="lazy"></a>
+            <a href="medias/fiche-1-galerie-2.avif" class="photo-agrandir"><img src="medias/fiche-1-galerie-2.avif" alt="le public pendant un concert rock" width="400" height="400" loading="lazy"></a>
         </div>
     </section>
 
-    <section class="bloc bloc--serre autre-concert">
-        <h2>Un autre concert ?</h2>
-            <article class="carte">
-                <a href="nila.html" class="carte__lien">
-                <img src="medias/item-2-nila.avif" alt="des machines et des synthétiseurs éclairés" class="carte__image" width="600" height="400" loading="lazy">
-                <div>
-                    <p class="etiquette">Électro</p>
-                    <h3>Nila</h3>
-                    <dl>
-                        <dt><img src="assets/icons/calendrier.svg" alt="Date :" class="carte__icone"></dt>
-                        <dd>Sam. 16 janv. · 22 h</dd>
-                        <dt><img src="assets/icons/map-pin.svg" alt="Lieu et tarif :" class="carte__icone"></dt>
-                        <dd>Grande salle · 15 €</dd>
-                    </dl>
-                </div>
-                </a>
-            </article>
-        <div class="autre-concert__navigation">
-            <button type="button" class="bouton-rond" aria-label="Concert précédent"><img src="assets/icons/bouton précédent.svg" alt=""></button>
-            <button type="button" class="bouton-rond" aria-label="Concert suivant"><img src="assets/icons/bouton suivant.svg" alt=""></button>
+    <section class="bloc bloc--serre autre-concert" aria-roledescription="carrousel" aria-labelledby="autre-concert-titre">
+        <h2 id="autre-concert-titre">Un autre concert ?</h2>
+        <div class="carrousel">
+            <ul class="carrousel__liste" id="carrousel-concerts" tabindex="0" aria-label="Autres concerts : faites défiler">
+                <li class="carrousel__element">
+                <article class="carte" data-concert="nila">
+                    <a href="nila.html" class="carte__lien">
+                    <img src="medias/item-2-nila.avif" alt="des machines et des synthétiseurs éclairés" class="carte__image" width="600" height="400" loading="lazy">
+                    <div>
+                        <p class="etiquette">Électro</p>
+                        <h3>Nila</h3>
+                        <dl>
+                            <dt><img src="assets/icons/calendrier.svg" alt="Date :" class="carte__icone"></dt>
+                            <dd>Sam. 16 janv. · 22 h</dd>
+                            <dt><img src="assets/icons/map-pin.svg" alt="Lieu et tarif :" class="carte__icone"></dt>
+                            <dd>Grande salle · 15 € · <strong class="complet">Complet</strong></dd>
+                        </dl>
+                    </div>
+                    </a>
+                </article>
+                </li>
+                <li class="carrousel__element">
+                <article class="carte" data-concert="kassim-et-la-fanfare-du-nord">
+                    
+                    <img src="medias/item-3-kassim-et-la-fanfare-du-nord.avif" alt="des cuivres sur scène" class="carte__image" width="600" height="400" loading="lazy">
+                    <div>
+                        <p class="etiquette">Jazz</p>
+                        <h3>Kassim et la Fanfare du Nord</h3>
+                        <dl>
+                            <dt><img src="assets/icons/calendrier.svg" alt="Date :" class="carte__icone"></dt>
+                            <dd>Jeu. 21 janv. · 20 h</dd>
+                            <dt><img src="assets/icons/map-pin.svg" alt="Lieu et tarif :" class="carte__icone"></dt>
+                            <dd>Club · 12 €</dd>
+                        </dl>
+                    </div>
+                    
+                </article>
+                </li>
+                <li class="carrousel__element">
+                <article class="carte" data-concert="tremplin-jeunes-talents">
+                    
+                    <img src="medias/item-4-tremplin-jeunes-talents.avif" alt="un jeune groupe en répétition" class="carte__image" width="600" height="400" loading="lazy">
+                    <div>
+                        <p class="etiquette">Tous styles</p>
+                        <h3>Tremplin jeunes talents</h3>
+                        <dl>
+                            <dt><img src="assets/icons/calendrier.svg" alt="Date :" class="carte__icone"></dt>
+                            <dd>Sam. 23 janv. · 19 h</dd>
+                            <dt><img src="assets/icons/map-pin.svg" alt="Lieu et tarif :" class="carte__icone"></dt>
+                            <dd>Grande salle · gratuit</dd>
+                        </dl>
+                    </div>
+                    
+                </article>
+                </li>
+                <li class="carrousel__element">
+                <article class="carte" data-concert="mira-loup">
+                    
+                    <img src="medias/item-5-mira-loup.avif" alt="une chanteuse au micro, lumière douce" class="carte__image" width="600" height="400" loading="lazy">
+                    <div>
+                        <p class="etiquette">Chanson</p>
+                        <h3>Mira Loup</h3>
+                        <dl>
+                            <dt><img src="assets/icons/calendrier.svg" alt="Date :" class="carte__icone"></dt>
+                            <dd>Ven. 29 janv. · 20 h 30</dd>
+                            <dt><img src="assets/icons/map-pin.svg" alt="Lieu et tarif :" class="carte__icone"></dt>
+                            <dd>Club · 14 €</dd>
+                        </dl>
+                    </div>
+                    
+                </article>
+                </li>
+                <li class="carrousel__element">
+                <article class="carte" data-concert="bruit-blanc">
+                    
+                    <img src="medias/item-6-bruit-blanc.avif" alt="un rappeur et une foule en contre-jour" class="carte__image" width="600" height="400" loading="lazy">
+                    <div>
+                        <p class="etiquette">Rap</p>
+                        <h3>Bruit Blanc</h3>
+                        <dl>
+                            <dt><img src="assets/icons/calendrier.svg" alt="Date :" class="carte__icone"></dt>
+                            <dd>Sam. 6 févr. · 21 h</dd>
+                            <dt><img src="assets/icons/map-pin.svg" alt="Lieu et tarif :" class="carte__icone"></dt>
+                            <dd>Grande salle · 20 €</dd>
+                        </dl>
+                    </div>
+                    
+                </article>
+                </li>
+            </ul>
+            <div class="autre-concert__navigation" hidden>
+                <button type="button" class="bouton-rond carrousel__precedent" aria-controls="carrousel-concerts" aria-label="Concert précédent"><img src="assets/icons/bouton précédent.svg" alt=""></button>
+                <button type="button" class="bouton-rond carrousel__suivant" aria-controls="carrousel-concerts" aria-label="Concert suivant"><img src="assets/icons/bouton suivant.svg" alt=""></button>
+            </div>
         </div>
     </section>
 </main>

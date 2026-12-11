@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page non trouvée — Haute Tension</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+    <header class="entete">
+        <a href="/index.html" class="marque">
+            <img src="/assets/icons/logo-eclair.svg" alt="" class="marque__logo">
+            <span class="marque__nom">Haute Tension</span>
+        </a>
+
+        <button popovertarget="menu-principal" popovertargetaction="toggle" class="menu-principal" aria-label="Ouvrir le menu">
+            <img src="/assets/icons/menu.svg" alt="">
+        </button>
+
+        <nav id="menu-principal" class="Menu" popover aria-label="Menu principal">
+            <div class="Menu__entete">
+                <a href="/index.html" class="marque">
+                    <img src="/assets/icons/logo-eclair.svg" alt="" class="marque__logo">
+                    <span class="marque__nom">Haute Tension</span>
+                </a>
+                <button popovertarget="menu-principal" popovertargetaction="hide" class="Menu__fermer" aria-label="Fermer le menu">
+                    <img src="/assets/icons/fermer.svg" alt="" class="Menu__fermer-icone">
+                </button>
+            </div>
+            <ul class="menu__liste">
+                <li><a href="/concerts.html" class="menu__lien">La programmation</a></li>
+                <li><a href="/la-salle.html" class="menu__lien">La salle</a></li>
+                <li><a href="/contact.html" class="menu__lien">Contact</a></li>
+                <li><a href="/mentions-legales.html" class="menu__lien">Mentions légales</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<main class="contenu contenu--mentions">
+    <nav class="ariane" aria-label="Fil d’Ariane">
+        <ol>
+            <li><a href="/index.html">Accueil</a></li>
+            <li><a href="/404.html" aria-current="page">Page 404</a></li>
+        </ol>
+    </nav>
+
+    <h1>Page 404</h1>
+    <p>Page non trouvée.</p>
+    <a href="/index.html" class="bouton">Retour à l’accueil <img src="/assets/icons/fleche-claire.svg" alt="" class="fleche"></a>
+</main>
+
+<div class="vague vague--vers-fonce"></div>
+
+    <footer class="pied">
+        <div class="pied__marque">
+            <img src="/assets/icons/logo-eclair.svg" alt="">
+            <p class="pied__nom">Haute Tension</p>
+        </div>
+
+        <div class="pied__infos">
+            <h2 class="pied__sous-titre">Salle de musiques actuelles</h2>
+            <p>3 rue de la Centrale, 25700 Valentigney</p>
+            <p>billetterie du mardi au vendredi, 14 h – 18 h · les soirs de concert dès l’ouverture des portes</p>
+        </div>
+
+        <ul class="pied__contacts">
+            <li class="pied__contact">
+                <img src="/assets/icons/courriel.svg" alt="Courriel :">
+                <a href="mailto:billetterie@haute-tension.fr" class="pied__lien">billetterie@haute-tension.fr</a>
+            </li>
+            <li class="pied__contact">
+                <img src="/assets/icons/telephone.svg" alt="Téléphone :">
+                <a href="tel:+33353010055" class="pied__lien">03 53 01 00 55</a>
+            </li>
+        </ul>
+
+        <ul class="pied__liens">
+            <li><a href="/concerts.html" class="pied__lien">La programmation</a></li>
+            <li><a href="/la-salle.html" class="pied__lien">La salle</a></li>
+            <li><a href="/contact.html" class="pied__lien">Contact</a></li>
+            <li><a href="/mentions-legales.html" class="pied__lien">Mentions légales</a></li>
+        </ul>
+
+        <p class="pied__copyright">© 2027 Haute Tension — association loi 1901</p>
+    </footer>
+
+</body>
+</html>

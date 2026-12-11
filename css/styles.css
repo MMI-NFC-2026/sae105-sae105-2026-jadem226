@@ -91,6 +91,7 @@ body {
 img { display: block; max-width: 100%; }
 h1, h2, h3, p, dl, dd, ul, figure, blockquote { margin: 0; }
 ul { padding: 0; list-style: none; }
+[hidden] { display: none !important; }
 
 :focus-visible {
   outline: 3px solid var(--logo-bouton);
@@ -226,6 +227,7 @@ figcaption, .equipe p, .filtres label, .infos dt, .contenu--mentions p {
 }
 
 .bouton-rond:hover { background-color: var(--accents); }
+.bouton-rond:disabled { opacity: 0.35; cursor: default; background: none; }
 
 /* Carte concert */
 .carte {
@@ -487,6 +489,96 @@ figcaption, .equipe p, .filtres label, .infos dt, .contenu--mentions p {
 
 .autre-concert__navigation { display: flex; justify-content: center; gap: 4.75rem; }
 
+/* Carrousel « Un autre concert ? » : défilement horizontal qui s’aimante
+   sur chaque carte (fonctionne aussi au doigt, sans JavaScript) */
+.carrousel { display: grid; gap: 1rem; }
+
+.carrousel__liste {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 100%;  /* une carte à la fois sur mobile */
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.carrousel__liste::-webkit-scrollbar { display: none; }
+.carrousel__element { scroll-snap-align: start; }
+.carrousel__element .carte { height: 100%; }
+
+/* Photos cliquables des fiches (s'ouvrent dans la visionneuse) */
+.photo-agrandir { display: block; cursor: zoom-in; }
+
+/* Visionneuse : photo en grand par-dessus la page (ticket #3) */
+.visionneuse {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 4rem 1.5rem 1.5rem;
+  border: 0;
+  background-color: var(--fond-2---footer);
+  color: var(--fond-principal-txt-fond-foncé);
+}
+
+.visionneuse[open] {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  gap: 1.5rem;
+  place-items: center;
+}
+
+.visionneuse::backdrop { background-color: var(--fond-2---footer); }
+body:has(.visionneuse[open]) { overflow: hidden; }  /* la page ne défile pas derrière */
+
+.visionneuse__figure { display: grid; gap: 0.75rem; justify-items: center; width: 100%; max-width: 60rem; }
+
+.visionneuse__image {
+  max-width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+  border-radius: var(--rayon-plan);
+}
+
+.visionneuse__legende { color: var(--accents); text-align: center; }
+
+.visionneuse__fermer {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.75rem;
+  display: grid;
+  place-items: center;
+  min-width: 3rem;
+  min-height: 3rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.visionneuse__navigation { display: flex; align-items: center; justify-content: center; gap: 1.5rem; }
+.visionneuse__compteur { min-width: 7rem; font-size: var(--size-s); text-align: center; }
+.visionneuse button img { filter: brightness(0) invert(0.95); }
+.visionneuse .bouton-rond:hover { background-color: var(--tracé-fond-foncé); }
+.visionneuse :focus-visible { outline-color: var(--accents); }
+
+/* Concert complet : mention rouille sur les cartes, message + lien sur la fiche */
+.complet { color: var(--icones-accent); font-weight: var(--gras); }
+.complet-bloc { display: grid; gap: 1.5rem; }
+.complet-bloc__texte { color: var(--txt-2); line-height: var(--hauteur-txt-principal); }
+
+.lien-attente {
+  width: fit-content;
+  color: var(--logo-bouton);
+  font-weight: var(--gras);
+  line-height: var(--hauteur-txt-principal);
+}
+
+.lien-attente:hover { text-decoration-thickness: 2px; }
+
 /* --- La salle ------------------------------------------------------------- */
 .video {
   display: block;
@@ -501,7 +593,14 @@ figcaption, .equipe p, .filtres label, .infos dt, .contenu--mentions p {
 .equipe { gap: 1.5rem; }
 
 .partenaires { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 2.5rem; }
-.partenaires img { width: 100%; height: 5.625rem; object-fit: cover; }
+/* Logos entièrement visibles (contain) dans des cases toutes identiques */
+.partenaires img {
+  width: 100%;
+  height: 5.625rem;
+  padding: 0.5rem;
+  object-fit: contain;
+  background-color: var(--bulles-texte);
+}
 
 /* --- Contact -------------------------------------------------------------- */
 .formulaire { display: grid; gap: 1.25rem; }
@@ -509,6 +608,13 @@ figcaption, .equipe p, .filtres label, .infos dt, .contenu--mentions p {
 .coordonnees li { gap: 0.5rem; }
 .coordonnees img { width: 1rem; height: 1rem; margin-top: 0.125rem; }
 .plan { width: 100%; height: auto; aspect-ratio: 232 / 180; object-fit: cover; }
+
+/* --- Mentions légales ----------------------------------------------------- */
+.credits { display: grid; gap: 0.5rem; color: var(--txt-2); }
+.credits li { padding-left: 1rem; text-indent: -1rem; }
+.credits li::before { content: "– "; }
+.contenu--mentions a { color: inherit; text-underline-offset: 0.2em; }
+.contenu--mentions a:hover { color: var(--logo-bouton); }
 
 /* ==========================================================================
    TABLETTE / BUREAU (à partir de 768 px)
@@ -536,11 +642,11 @@ figcaption, .equipe p, .filtres label, .infos dt, .contenu--mentions p {
   .temoignage blockquote p { font-size: var(--size-title-l); }
   .fiche__figure img { height: 24rem; }
   .galerie img { height: 18rem; }
-  .autre-concert { max-width: 24rem; }
+  .carrousel__liste { grid-auto-columns: calc((100% - 2 * 1rem) / 3); }
   .formulaire, .intro__texte, .contenu--mentions p { max-width: 40rem; }
   .pied__liens { flex-direction: row; flex-wrap: wrap; column-gap: 2rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  * { transition: none !important; }
+  * { transition: none !important; scroll-behavior: auto !important; }
 }
